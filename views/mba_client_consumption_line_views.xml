@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mba_client_consumption_line_view_form_note" model="ir.ui.view">
+        <field name="name">mba.client.consumption.line.form.note</field>
+        <field name="model">mba.client.consumption.line</field>
+        <field name="inherit_id" ref="mba_client_consumption.mba_client_consumption_line_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='api_name']" position="after">
+                <field name="note"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

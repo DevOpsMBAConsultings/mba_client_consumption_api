@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mba_client_subscription_view_list_client_code" model="ir.ui.view">
+        <field name="name">mba.client.subscription.list.client.code</field>
+        <field name="model">mba.client.subscription</field>
+        <field name="inherit_id" ref="mba_client_consumption.mba_client_subscription_view_list"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="client_code" optional="show"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="mba_client_subscription_view_form_client_code" model="ir.ui.view">
+        <field name="name">mba.client.subscription.form.client.code</field>
+        <field name="model">mba.client.subscription</field>
+        <field name="inherit_id" ref="mba_client_consumption.mba_client_subscription_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="client_code"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="mba_client_subscription_view_search_client_code" model="ir.ui.view">
+        <field name="name">mba.client.subscription.search.client.code</field>
+        <field name="model">mba.client.subscription</field>
+        <field name="inherit_id" ref="mba_client_consumption.mba_client_subscription_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="client_code"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
